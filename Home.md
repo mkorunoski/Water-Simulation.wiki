@@ -1,1 +1,1 @@
-Screenshot of the application:
+Water Simulation
